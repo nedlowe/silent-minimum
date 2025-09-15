@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+from game_of_life.cli import run
+
+if __name__ == "__main__":
+    run()
+
